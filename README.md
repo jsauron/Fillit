@@ -1,77 +1,45 @@
-# FILLIT
-  
-* *Fillit is a tetris solver that takes as input a list of pieces (tetriminos) and displays on the standart output the smallest possible square formed by these pieces*
-* *It is a project at 42 school*
+# Fillit
 
-## Built With
+A **Tetris solver** in C: given a list of tetriminos, it finds the **smallest possible square** that fits all of them, using backtracking. Duo project at 42 School.
 
-C language
+## Installation
 
-## Return Value
- 
-* Display a tetris visualisator
- 
-## Compiling
- 
-* Git clone https://github.com/jsauron/fillit.git
-* Create files of tetriminos
-* *Exemple* :
+```sh
+git clone https://github.com/jsauron/Fillit.git
+cd Fillit
+make
 ```
-$> cat [file] | cat -e
-...#$
-...#$
-...#$
-...#$
-$
-....$
-....$
-....$
-####$
-$ 
-.###$
-...#$ 
-....$
-....$ 
-$
-....$
-..##$
-.##.$
-....$
-$ 
-....$
-.##.$
-.##.$
-....$
-$
-....$
-....$
-##..$
-.##.$
-$
-##..$
-.#..$ 
-.#..$
-....$ 
-$
-....$
-###.$
-.#..$
-....$
-```
+
 ## Usage
 
-Run `Make` and `./fillit [file]`
+The input file contains up to 26 tetriminos, each on a 4×4 grid, separated by an empty line:
 
 ```
-$> ./fillit [file] | cat -e
-ABBBB.$
-ACCCEE$
-AFFCEE$
-A.FFGG$
-HHHDDG$
-.HDD.G$ $>
+...#
+...#
+...#
+...#
+
+....
+....
+....
+####
 ```
 
-## Author
+```sh
+./fillit pieces.txt
+```
 
-**Jeanne Sauron**
+Each piece is printed with its own letter:
+
+```
+ABBBB.
+ACCCEE
+AFFCEE
+A.FFGG
+```
+
+## Authors
+
+- [Jeanne Sauron](https://github.com/jsauron)
+- tsisadag
